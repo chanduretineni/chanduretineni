@@ -1,55 +1,54 @@
-<h1 align="center">Hi 👋, I'm Chandu Retineni</h1>
-<h3 align="center">A Full-Stack Developer building end-to-end web solutions.</h3>
+# Chandu Retineni
 
-<p align="center">
-  <a href="https://linkedin.com/in/chandu-retineni" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:chanduretineni@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
+**Backend & AI Software Engineer | Python, FastAPI, Distributed Systems & Production LLM Agents**
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-chanduretineni.github.io-0A66C2?style=for-the-badge)](https://chanduretineni.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/chandu-retineni-64864819a/)
+[![Email](https://img.shields.io/badge/Email-chanduretineni%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chanduretineni@gmail.com)
 
-### About Me
+## About
 
-I'm a passionate developer with experience in Python (FastAPI, Flask), Java (Spring Boot), and JavaScript (Node.js, Express). I enjoy creating scalable and user-focused applications and have a strong background in database design and cloud deployment with AWS. I thrive in collaborative environments and enjoy working with cross-functional teams.
+AI & Backend Software Engineer with 4+ years at IBM building async Python/FastAPI microservices and distributed backends.
+I put deterministic backend guardrails around enterprise LLM agents: RBAC, validation, approvals and data scoping live in code, not in prompts.
+I care about measurable production reliability: latency percentiles, tool-call success and cost.
 
----
+## Production Highlights
 
-### 🚀 Creative Projects
+- **Talent-review agent at scale:** led a ReAct talent-review agent and FastAPI backend serving **27k managers**, cutting errors by **90%**.
+- **Agent reliability:** own observability for **6 live enterprise agents** at **98.9% tool-call reliability**, with weekly P50/P95/P99 latency and LLM cost tuning.
+- **Distributed scheduling:** multi-pod scheduler built on MongoDB lease locks, plus BFS manager-chain delegation with duplicate-action prevention.
+- **Access control and data residency:** DB-driven RBAC and ContextVar data-residency filtering across **6 microservices**.
 
-- **DevConnect - Social Platform for Developers**
-  - A full-stack application built with a **React** frontend and a **FastAPI** (Python) backend to help developers showcase projects, write technical blogs, and find collaborators.
-  - Implemented a flexible **MongoDB** schema for user profiles and project data, and deployed the application using **Docker** on **AWS EC2**.
+## Featured Systems
 
-- **Insightify - Data Visualization Dashboard**
-  - A web tool that allows users to upload datasets and generate interactive visualizations.
-  - Architected using a microservices approach with **Node.js** for the API gateway and a **Python** service using **Pandas** for data processing.
+### Multi-Tenant Agentic RAG & Document Intelligence Platform
+*In active development — public release coming soon*
 
-- **CodeClips - Cloud Snippet Manager**
-  - A secure, cloud-native application for developers to save, tag, and share code snippets.
-  - Developed a robust REST API using **Java (Spring Boot)** and managed data with a **SQL** database, all hosted on AWS.
+- FastAPI + LangGraph agent with Postgres checkpointing (`AsyncPostgresSaver`) and human-in-the-loop `interrupt()` approvals for idempotent writes.
+- Hybrid search: pgvector HNSW + PostgreSQL full-text search, fused with RRF and cross-encoder reranking.
+- Tenant/role ACLs enforced in SQL through a request-scoped ContextVar, not in prompts.
+- Redis Lua rate limiting and version-keyed cache invalidation.
+- Celery + S3 ingestion with idempotent jobs and a dead-letter queue.
+- Automated evals and Langfuse tracing.
 
----
+### Production LLM Gateway & Model Router
+*In active development — public release coming soon*
 
-### 💻 Technical Skills
+- OpenAI-compatible async FastAPI proxy.
+- Redis circuit breakers and pre-first-byte failover across providers.
+- Complexity-based model routing and tenant-isolated semantic caching.
+- Atomic Redis Lua USD budget controls and PII / prompt-injection guardrails.
+- Kafka (Redpanda) telemetry feeding Prometheus and Grafana.
 
-- **Languages:** Python, Java, JavaScript, SQL
-- **Frameworks:** FastAPI, Flask, Spring Boot, Express.js, React 
-- **Data Tools:** Apache Spark, Pandas, NumPy, Matplotlib 
-- **Cloud & DevOps:** AWS (EC2, S3), Docker, GitHub Actions, CI/CD 
-- **Concepts:** Microservices, REST API Design, OOP, Agile, TDD 
+## Core Stack
 
----
+- **AI & LLM Systems:** LLM Agents (ReAct, Tool Calling), LangGraph, RAG (Hybrid Search, Reranking), Model Routing, Semantic Caching, Guardrails, Automated Evals, Langfuse, OpenTelemetry
+- **Backend & Distributed:** Python, FastAPI, asyncio, Pydantic, Microservices, REST / OpenAPI, Redis, Celery, Circuit Breakers, Distributed Locking, Idempotency, RBAC, OAuth 2.0 / JWT
+- **Data & Messaging:** PostgreSQL (pgvector, FTS), MongoDB, IBM Db2, SQLAlchemy, Alembic, Apache Kafka, SQL
+- **Cloud, Infra & Testing:** AWS (EC2, RDS, S3), Docker, Kubernetes / OpenShift, GitHub Actions CI/CD, Prometheus, Grafana, pytest, Locust
 
-### 🌱 I'm Currently Learning
+## Currently Focused On
 
-- Exploring advanced features in **Next.js** to build more powerful front-end applications.
-
----
-
-### 💬 Let's Connect!
-
-I'm always open to discussing new projects, creative ideas, or opportunities in the tech space. Feel free to ask me about **FastAPI, React, Python, Java, or JavaScript**. You can reach me at **chanduretineni@gmail.com**.
+- Production AI infrastructure
+- Hybrid retrieval evaluations
+- Distributed systems engineering
